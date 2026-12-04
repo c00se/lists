@@ -8,6 +8,7 @@ Extra UniFi lists to try **on top of** the live files. The live files are `block
 | [2](#2) | Files |
 | [3](#3) | Why the filters |
 | [4](#4) | Rebuild |
+| [5](#5) | VPN traffic |
 
 &nbsp;
 
@@ -86,3 +87,21 @@ python3 -I block/proposed/make.py . ../blocklist ../whitelist <scratch folder>
 ```
 
 It writes the five files and `stats.json` (the count dropped by each check) into `block/proposed/`.
+
+&nbsp;
+
+## 5
+
+**VPN traffic (2026-12-04).** Each zone needs its own list policies, because UniFi takes one source zone per policy.
+
+| Exit | List policies | IP lists | Domain lists |
+|---|---|---|---|
+| UniFi WireGuard server (Vpn zone, `10.100.100.0/24`) | E-00, E-03a, E-03b exist (paused with the rest) | Work | Work only if the client sends all traffic through the tunnel (`AllowedIPs = 0.0.0.0/0`) and uses the gateway `10.100.100.1` for DNS |
+| 201–203 (VPN-Out, provider tunnels) | **None** | Add `E-03a Blocklist IPs VPN-Out→External` (Block, `IP-BLOCK`, syslog on), plus one per extra IP list. Reorder it above the zone default | **Can't work.** G-08 stops VPN-Out using the gateway's DNS, on purpose, so a domain list never learns IPs. Use the provider's blocking (Proton NetShield on VPN3) |
+| Media 190 through WARP | Media's E-00, E-03a, E-03b | Work | Work: E-02 and E-02b keep Media's lookups on the gateway |
+
+**Unproven:**
+
+- That UniFi applies these External-zone policies to traffic leaving through a VPN client tunnel (WARP, 201–203).
+- Which zone Teleport (`192.168.2.0/24`) is in.
+- Whether DNS over HTTPS from the Vpn zone gets past the domain lists, since E-02b covers Media only.
