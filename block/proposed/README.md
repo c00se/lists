@@ -32,11 +32,12 @@ Name checks after the build: the only matches for big brands were look-alikes (`
 
 ## 2
 
+**Live list cleaned (2026-12-04, your call).** `block/host.txt` lost 158 names (161 lines with duplicates) that sit on shared CDN IPs, CNAME to a CDN, or sit under a service you use. They are now in `block/host-shared-cdn.txt`, grouped by reason, to block at DNS (Technitium, UniFi ad blocking), never in a firewall policy.
+
 **Files.** Try them in this order, one step at a time.
 
 | Step | File | Source |
 |---|---|---|
-| Block 0 | `host-00-live-safe.txt` | The live `block/host.txt` (`DOM-BLOCK`) minus 158 unsafe names: 54 CNAME to a CDN, 40 Cloudflare, 28 protected suffix, 18 CloudFront, 17 Google, 1 Fastly. 316 left, 120 of which don't resolve today (harmless). Use it **in place of** `DOM-BLOCK` in a block policy. Removed names and reasons: `host-00-removed.tsv` |
 | Allow 1 | `allow/proposed/hosts-01-infra-media.txt` | GitHub, Docker Hub, UniFi cloud, Cloudflare DNS and WARP, Tailscale, OS mirrors, Let's Encrypt, CrowdSec, Anthropic, the R-01 AU media and Brightcove names |
 | Block 1 | `host-01-curated.txt` | `c00se/blocklist` `list-hostnames*.txt`: the ~3,000-name list from 2026-12-03, before the 95k switch |
 | Block 2 | `host-02-ads-consensus.txt` | Ad and tracker names on 3 or more of 11 lists (hagezi pro.mini, AdGuard DNS, anudeepND, EasyList, EasyPrivacy, Prigent-Ads, yoyo, d3ward, StevenBlack, frogeye, plus your own lists), most-listed first |

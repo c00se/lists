@@ -1,44 +1,25 @@
 yt.moatads.com
 us.intellitxt.com
 evolveplatform.net
-dashboard.evolveplatform.net
-www-googletagmanager.l.google.com
-adservice.google.com.au
 a1.adstore.jp
 ad.fyber.angsrvr.com
-ade.googlesyndication.com
 rules.noadblock.org
-wildcard.moatads.com.edgekey.net
-sdk.appsflyer.com
-c0.adalyser.com
-c2.adalyser.com
-c3.adalyser.com
-c5.adalyser.com
 hb.nexage.com
 hbopenbid.pubmatic.com
 ezoic.net
 g.ezoic.net
 acceptable.a-ads.com
-prg.smartadserver.com
 player.adtelligent.com
 hb.adtelligent.com
-outcome-ssp.supersonicads.com
 au.np.adproxy.ndmdhs.com
 au-integration.citrusad.com
 ads.samsung.com
 samsungads.com
-sdk.iad-01.braze.com
-sdk.iad-02.braze.com
-sdk.iad-03.braze.com
-sdk.iad-04.braze.com
-sdk.iad-05.braze.com
-sdk.iad-06.braze.com
 ads-eu.amillionads.com
 ad.mopub.com
 engine.fyber.com
 
 # Cydia/Bigboss
-quantummetric.com
 cydia.saurik.com.cdngc.net
 
 # NewsCorp
@@ -54,25 +35,19 @@ usc.adserver.snapads.com
 euw.adserver.snapads.com
 
 # LA Times
-ad-cdn.technoratimedia.com
 content.synapsys.us
 
 # Vungle
 www.vungle.com
-e5019.e2.akamaiedge.net
 
 
 # In-browser Cryptocurrency (Bitcoin-like) miners
-coin-hive.com
 coinhiveproxy.com
-jsecoin.com
-crypto-loot.com
 
 # BlockAdBlock Trackers
 bannertrack.net
 serve.bannertrack.net
 yasni.bannertrack.net
-adtrackers.net
 zoover.adtrackers.net
 serve.adtrackers.net
 
@@ -80,27 +55,18 @@ serve.adtrackers.net
 instartlogic.com
 www.instartlogic.com
 opencache.com
-www.opencache.com
 sdad.guru
-www.sdad.guru
 volantix.com
 www.volantix.com
 insnw.net
 www.insnw.ne
 inscname.net
-www.inscname.net
 
 # SBS On Demand T&T
 thefilter.com
 www.thefilter.com
 api211.thefilter.com
-d16s8pqtk4uodx.cloudfront.net
-d20i5e3rqc90ne.cloudfront.net
-d29usylhdk1xyu.cloudfront.net
-d3hmp0045zy3cs.cloudfront.net
-docj27ko03fnu.cloudfront.net
 rpxnow.com
-nexus.ensighten.com
 
 # Unknown anti-adblock
 www.summerhamster.com
@@ -110,33 +76,20 @@ roosterfirework.com
 
 ## Tracking & Telemetry ##
 cws.conviva.com
-metrics.plex.tv
-analytics.plex.tv
 invisioncloudstats.com
-api.branch.io
 www.usekahuna.com
 gate.hockeyapp.net
 msmetrics.ws.sonos.com
-sdk.kidoz.net
-cdn.kidoz.net
 advertising.oriel.io
-rules.quantcount.com
 api.viafoura.co
-placements.tapjoy.com
-content.tapjoy.com
 rpc.tapjoy.com
 tracking.monsido.com
-stats.zotabox.com
-static.zotabox.com
 batch.upsight-api.com
 single.upsight-api.com
 bootstrap.upsight-api.com
 fast-nc.appcues.com
 analytics.servogram.io
-ancestry.siteintercept.qualtrics.com
-www.movable-ink-2183.com
 c.tracking.goodgamestudios.com
-cdn.monsido.com
 incoming.telemetry.mozilla.org
 info.muxy.io
 melonmail.melon.com.au
@@ -150,49 +103,31 @@ reports.crashlytics.com
 secure.informaction.com
 serve.adtrackers.net
 sofia.trustx.org
-ssor.tribdss.com
 statgw2.devtodev.com
 track.mmsvc.io
 api.south.kontagent.net
 kvinit-prod.api.kochava.com
-is-tracking-pixel-api-prod.appspot.com
 rs.fullstory.com
-api-lytics.macpaw.com
 www.fullstory.com
 adc-ad-assets.adtilt.com
 file-cdn.beeketing.com
-acdn.adnxs.com
-api.privy.com
 app.adjust.com
 cdn.districtm.io
-dc.railgun.works
-deploygate.com
 detect.rayjump.com
 gate.datacaciques.com
-i.frg.im
 open.inkfrog.com
-thor.blindferret.media
 thor.rtk.io
 jita.rtk.io
 sync.rtk.io
 match.prod.bidr.io
 pingback.issuu.com
 scs.webtrends.com
-sdk-cdn.beeketing.com
-sdk.beeketing.com
 settings.crashlytics.com
-sdk.appsflyer.com
-stats.appsflyer.com
-static.tidiochat.com
 settings.crashlytics.com
 app.adjust.com
-buy-au.piano.io
-piano.io
-trk.klclick.com
 collectorb.tvsquared.com
 stats.graitec.net
 ls.srvcs.tumblr.com
-deliver.oztam.com.au
 collector.abc-host.net.au
 app-analytics.snapchat.com
 #gfwsl.geforce.com
@@ -205,16 +140,10 @@ telemetry.gfe.nvidia.com
 #rds-assets.nvidia.com 
 #assets.nvidiagrid.net
 #events.gfe.nvidia.com
-telemetry.malwarebytes.com
-tags.tiqcdn.com
-open.oneplus.net 
 analytics.kidoz.net
-d35fgcharv2shj.cloudfront.net
 www.adiode.com
 adiode.com
-api.redshell.io
 in.treasuredata.com
-assets.micpn.com
 ink1001.com
 iphone.aut5.com
 update.aut5.com
@@ -239,7 +168,6 @@ specialdeals.g5e.com
 aloseks.org
 shortyz.co
 groceriesgiftcards.com
-campingforthefunofit.com
 
 # OSXMokes
 cameforcameand33212.com
@@ -253,24 +181,17 @@ uaswitcher.org
 api.data-monitor.info
 
 # Ad servers used in German-speaking regions
-aax-eu.amazon-adsystem.com
 adnxs.com
 api.amplitude.com
 asadcdn.com
 casper.p7s1.net
 cdn.wbtrk.net
-cs4.wettercomassets.com
-doubleclick.net
 fhm.degearwom.de
 geid.wbtrk.net
-googlesyndication.com
 googletagservices.com
 iframe.chefkoch.deioam.de
-pagead2.googlesyndication.com
 pixel.adsafeprotected.com
-promoted.soundcloud.com
 pv.medialead.de
-securepubads.g.doubleclick.net
 wetter.pushwoosh.com
 
 # https://blog.confiant.com/tag-barnakle-one-year-later-120-more-revive-adserver-hacks-f3e5b3bc8e70
@@ -281,28 +202,20 @@ ads.mygc.com.au
 ads.performanceracing.com
 ads.tcsemotion.com
 ads.veterinaren.nu
-ads2.focus-news.net
-asianmedia.com
 engagement.sandesh.com
 england365.gr
 mtrck.info
 p.posventa.info
-ac24horas.com
 ad.aniu.tv
 ad.investmap.pl
 ad.mds.lv
 ad.zfk.de
-admanager.uptodown.com
-ads.4x4brasil.com.br
 ads.adsolut.in
 ads.baotainguyenmoitruong.vn
 ads.catmedia.cat
 ads.citymagazine.rs
-ads.ck101.com
-ads.d3corp.com
 ads.diariodehuelva.es
 ads.directa.cat
-ads.easyodds.com
 ads.ejz.de
 ads.elperiodic.ad
 ads.eltemps.cat
@@ -315,10 +228,8 @@ ads.motorgraph.com
 ads.newsbook.com.mt
 ads.press24.mk
 ads.republica.com.uy
-ads.samartdigitalmedia.com
 ads.shasha.ps
 ads.tirabol.cat
-ads.tuniscope.com
 ads.tvh.no
 ads.uh.ro
 ads.urgente24.com
@@ -326,12 +237,9 @@ ads.warrelics.eu
 ads.zilesinopti.ro
 ads1.knxs.net
 ads2.epsilonnet.gr
-ads2.jenite.bg
-ads5.matichon.co.th
 adserv.emh.ch
 adserver.automobilwoche.de
 adserver.desnivel.com
-adserver.diariodosertao.com.br
 adserver.greeners.co
 adserver.krankenkassennetz.de
 adserver.lasiciliaweb.it
@@ -357,7 +265,6 @@ kampane.virtualstudio.sk
 lakewoodmediagroup.net
 leadz01.isn.nl
 miranda.bounced.de
-murciaeconomia.folioserver.com
 ngex.com
 openx.jawharafm.net
 openx.mediatrust.de
@@ -366,7 +273,6 @@ ox.ghanasoccernet.com
 pub.macommune.info
 pub.naiz.eus
 pubs2.latinspots.com
-reklama.silnet.pl
 rev.contractoruk.com
 revive.agenda.ge
 revive.bdnews24.com
@@ -384,10 +290,7 @@ treehouse.wwoz.org
 urbantoronto.ca
 visualise.click
 wer.schwarzwaelder-bote.de
-www.4x4brasil.com.br
-www.actuabd.com
 www.bioverlag-online.de
-www.drumcorpsplanet.com
 www.ecofinads.com
 www.miciudadreal.es
 www.pivata.net
@@ -402,86 +305,33 @@ line2lime.com
 adbigline.network
 reticulumlyn.com
 bibugal.network
-hoshiwa.com
 wetral.com
 galikos.com
 
 
 # Turtlecute Host List (CC BY-NC-SA 4.0), 127 hosts, upstream updated 7/11/2026
 # Source: https://adblock.turtlecute.org/d3host.adblock
-adtago.s3.amazonaws.com
-analyticsengine.s3.amazonaws.com
-analytics.s3.amazonaws.com
-advice-ads.s3.amazonaws.com
-pagead2.googlesyndication.com
-adservice.google.com
-pagead2.googleadservices.com
-afs.googlesyndication.com
-stats.g.doubleclick.net
-ad.doubleclick.net
-static.doubleclick.net
-m.doubleclick.net
-mediavisor.doubleclick.net
 ads30.adcolony.com
 adc3-launch.adcolony.com
 events3alt.adcolony.com
 wd.adcolony.com
-static.media.net
 media.net
-analytics.google.com
-click.googleanalytics.com
-google-analytics.com
-ssl.google-analytics.com
-adm.hotjar.com
 identify.hotjar.com
-insights.hotjar.com
-script.hotjar.com
-surveys.hotjar.com
-careers.hotjar.com
 mouseflow.com
-cdn.mouseflow.com
 o2.mouseflow.com
 gtm.mouseflow.com
 api.mouseflow.com
 tools.mouseflow.com
-cdn-test.mouseflow.com
-freshmarketer.com
 claritybt.freshmarketer.com
-fwtracks.freshmarketer.com
 luckyorange.com
-api.luckyorange.com
 realtime.luckyorange.com
-cdn.luckyorange.com
-w1.luckyorange.com
-upload.luckyorange.net
-cs.luckyorange.net
-settings.luckyorange.net
 stats.wp.com
 notify.bugsnag.com
 sessions.bugsnag.com
 api.bugsnag.com
 app.bugsnag.com
-browser.sentry-cdn.com
 app.getsentry.com
-pixel.facebook.com
-an.facebook.com
-static.ads-twitter.com
-ads-api.twitter.com
-ads.linkedin.com
-analytics.pointdrive.linkedin.com
-ads.pinterest.com
-log.pinterest.com
-trk.pinterest.com
-events.reddit.com
 events.redditmedia.com
-ads.youtube.com
-ads-api.tiktok.com
-analytics.tiktok.com
-ads-sg.tiktok.com
-analytics-sg.tiktok.com
-business-api.tiktok.com
-ads.tiktok.com
-log.byteoversea.com
 ads.yahoo.com
 analytics.yahoo.com
 geo.yahoo.com
@@ -498,14 +348,11 @@ metrika.yandex.ru
 offerwall.yandex.net
 adfox.yandex.ru
 auction.unityads.unity3d.com
-webview.unityads.unity3d.com
 config.unityads.unity3d.com
 adserver.unityads.unity3d.com
-iot-eu-logser.realme.com
 iot-logser.realme.com
 bdapi-ads.realmemobile.com
 bdapi-in-ads.realmemobile.com
-api.ad.xiaomi.com
 data.mistat.xiaomi.com
 data.mistat.india.xiaomi.com
 data.mistat.rus.xiaomi.com
@@ -523,16 +370,8 @@ logservice.hicloud.com
 logservice1.hicloud.com
 logbak.hicloud.com
 click.oneplus.cn
-open.oneplus.net
 samsungads.com
 smetrics.samsung.com
 nmetrics.samsung.com
 samsung-com.112.2o7.net
 analytics-api.samsunghealthcn.com
-iadsdk.apple.com
-metrics.icloud.com
-metrics.mzstatic.com
-api-adservices.apple.com
-books-analytics-events.apple.com
-weather-analytics-events.apple.com
-notes-analytics-events.apple.com
