@@ -180,3 +180,15 @@ nmetrics.samsung.com
 samsung-com.112.2o7.net
 smetrics.samsung.com
 www.vungle.com
+
+# Moved 2026-12-05 before DOM-BLOCK went into a policy: Akamai edge IPs (5), CNAME to Netlify, ahacdn, Kingsoft/ENA CDN (5). Checked by Cloudflare DoH + reverse DNS: 10
+opencache.com
+sdad.guru
+insnw.net
+inscname.net
+media.net
+www.fullstory.com
+player.adtelligent.com
+data.mistat.xiaomi.com
+data.mistat.india.xiaomi.com
+data.mistat.rus.xiaomi.com
