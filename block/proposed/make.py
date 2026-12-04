@@ -2,8 +2,8 @@
 """Build the proposed UniFi lists in block/proposed/ and allow/proposed/.
 
 Usage: python3 -I make.py <lists repo> <blocklist repo> <whitelist repo> <sources dir>
-<sources dir> holds the downloaded third-party lists, named by the first 8 hex chars of
-md5(url) (see SOURCES below). Written 2026-12-04, Task 6. Run once by the agent; not on CI.
+<sources dir> caches the third-party lists (downloaded if missing), named by the first
+8 hex chars of md5(url + newline). Written 2026-12-04, Task 6. Run once by the agent; not on CI.
 
 Every file holds at most CAP entries. Nothing here touches the live files
 (block/host.txt, block/ip.txt, allow/hosts.txt, allow/ip.txt).
@@ -27,7 +27,12 @@ lists_repo, bl_repo, wl_repo, src = sys.argv[1:5]
 LABEL = re.compile(r'^(?!-)[a-z0-9-]{1,63}(?<!-)$')
 
 def src_file(url):
-    return os.path.join(src, hashlib.md5((url + '\n').encode()).hexdigest()[:8])
+    """Local copy of a source list; downloaded into <sources dir> if missing."""
+    p = os.path.join(src, hashlib.md5((url + '\n').encode()).hexdigest()[:8])
+    if not os.path.exists(p):
+        os.makedirs(src, exist_ok=True)
+        open(p, 'w').write(fetch(url))
+    return p
 
 def read(p):
     return open(p, encoding='utf-8', errors='replace').read() if os.path.exists(p) else ''
