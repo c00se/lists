@@ -15,12 +15,18 @@ Extra UniFi lists to try **on top of** the live files. The live files are `block
 
 **Status, 2026-12-04 (handover).**
 
-| Item | State |
-|---|---|
-| `allow/proposed/hosts-01-infra-media.txt` | **Done.** 47 names not yet covered by `allow/hosts.txt` |
-| `make.py` | Written. Its first run was still doing DNS lookups when the session closed, so **no block or IP files exist yet**. Rerun it ([4](#4)) |
-| PR | Open on branch `claude/intelligent-brahmagupta-hzv2p5`. Merge once the five files are in |
-| UniFi | Nothing added. All E-00, E-03a and E-03b policies have been **paused** since 2026-12-04 08:10 UTC. The live `c00se/lists` Network Lists are in no policy |
+| File | Entries | Kept of | Main drops |
+|---|---|---|---|
+| `allow/proposed/hosts-01-infra-media.txt` | 47 | – | Names already in `allow/hosts.txt` |
+| `host-01-curated.txt` | 1,668 | 3,133 | 638 CNAME to a CDN, 434 protected suffix, 197 don't resolve, 59 CDN range |
+| `host-02-ads-consensus.txt` | 9,000 | 20,608 (18,500 looked up) | 4,749 CDN range (4,244 Cloudflare), 3,704 don't resolve, 653 CNAME to a CDN |
+| `host-03-threats.txt` | 9,000 | 160,478 (25,966 looked up) | 9,470 don't resolve, 5,538 CDN range, 3,752 protected or shared-hosting suffix, 1,290 CNAME to a CDN |
+| `ip-01-firehol-l1.txt` | 4,628 | 4,640 | 12 reserved or wider than /8 |
+| `ip-02-curated.txt` | 7,775 | 9,500 | 1,725 already covered by `ip-01` |
+
+Built 2026-12-04 at about 09:20 UTC. Every count per check is in `stats.json`. None of these lists is in UniFi. All E-00, E-03a and E-03b policies have been **paused** since 2026-12-04 08:10 UTC, and the live `c00se/lists` Network Lists are in no policy.
+
+Name checks after the build: the only matches for big brands were look-alikes (`icloud.com.auth-id.us`, `apple.analnoe24.com`, `google.he.cn`) and Apple China telemetry `feedbackws.icloud.com.cn`, which is not on Apple's `17.0.0.0/8`. No `/32` entries, and no private IPs or public resolvers.
 
 &nbsp;
 
