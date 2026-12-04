@@ -1,0 +1,159 @@
+# name	reason (resolved 2026-12-04, Cloudflare DoH, IPv4)
+dashboard.evolveplatform.net	CDN range (Cloudflare)
+www-googletagmanager.l.google.com	protected suffix
+adservice.google.com.au	CDN range (Google)
+ade.googlesyndication.com	CDN range (Google)
+wildcard.moatads.com.edgekey.net	protected suffix
+sdk.appsflyer.com	CDN range (CloudFront)
+c0.adalyser.com	CNAME to shared CDN
+c2.adalyser.com	CNAME to shared CDN
+c3.adalyser.com	CNAME to shared CDN
+c5.adalyser.com	CNAME to shared CDN
+prg.smartadserver.com	CNAME to shared CDN
+outcome-ssp.supersonicads.com	CDN range (CloudFront)
+sdk.iad-01.braze.com	CNAME to shared CDN
+sdk.iad-02.braze.com	CNAME to shared CDN
+sdk.iad-03.braze.com	CNAME to shared CDN
+sdk.iad-04.braze.com	CNAME to shared CDN
+sdk.iad-05.braze.com	CNAME to shared CDN
+sdk.iad-06.braze.com	CNAME to shared CDN
+quantummetric.com	CDN range (Cloudflare)
+ad-cdn.technoratimedia.com	CNAME to shared CDN
+e5019.e2.akamaiedge.net	protected suffix
+coin-hive.com	CDN range (Cloudflare)
+jsecoin.com	CDN range (Cloudflare)
+crypto-loot.com	CDN range (Cloudflare)
+adtrackers.net	CDN range (Cloudflare)
+www.opencache.com	CNAME to shared CDN
+www.sdad.guru	CNAME to shared CDN
+www.inscname.net	CNAME to shared CDN
+d16s8pqtk4uodx.cloudfront.net	protected suffix
+d20i5e3rqc90ne.cloudfront.net	protected suffix
+d29usylhdk1xyu.cloudfront.net	protected suffix
+d3hmp0045zy3cs.cloudfront.net	protected suffix
+docj27ko03fnu.cloudfront.net	protected suffix
+nexus.ensighten.com	CNAME to shared CDN
+metrics.plex.tv	protected suffix
+analytics.plex.tv	protected suffix
+api.branch.io	CDN range (CloudFront)
+sdk.kidoz.net	CNAME to shared CDN
+cdn.kidoz.net	CNAME to shared CDN
+rules.quantcount.com	CNAME to shared CDN
+placements.tapjoy.com	CDN range (CloudFront)
+content.tapjoy.com	CNAME to shared CDN
+stats.zotabox.com	CDN range (Cloudflare)
+static.zotabox.com	CDN range (Cloudflare)
+ancestry.siteintercept.qualtrics.com	CNAME to shared CDN
+www.movable-ink-2183.com	CDN range (CloudFront)
+cdn.monsido.com	CNAME to shared CDN
+ssor.tribdss.com	CNAME to shared CDN
+is-tracking-pixel-api-prod.appspot.com	CDN range (Google)
+api-lytics.macpaw.com	CDN range (Cloudflare)
+acdn.adnxs.com	CNAME to shared CDN
+api.privy.com	CDN range (Cloudflare)
+dc.railgun.works	CDN range (Cloudflare)
+deploygate.com	CDN range (CloudFront)
+i.frg.im	CNAME to shared CDN
+thor.blindferret.media	CNAME to shared CDN
+sdk-cdn.beeketing.com	CDN range (Cloudflare)
+sdk.beeketing.com	CDN range (Cloudflare)
+stats.appsflyer.com	CDN range (CloudFront)
+static.tidiochat.com	CDN range (Cloudflare)
+buy-au.piano.io	CDN range (Cloudflare)
+piano.io	CDN range (Cloudflare)
+trk.klclick.com	CDN range (CloudFront)
+deliver.oztam.com.au	protected suffix
+telemetry.malwarebytes.com	CNAME to shared CDN
+tags.tiqcdn.com	CNAME to shared CDN
+open.oneplus.net	CNAME to shared CDN
+d35fgcharv2shj.cloudfront.net	protected suffix
+api.redshell.io	CNAME to shared CDN
+assets.micpn.com	CDN range (CloudFront)
+campingforthefunofit.com	CDN range (Cloudflare)
+aax-eu.amazon-adsystem.com	CNAME to shared CDN
+cs4.wettercomassets.com	CDN range (CloudFront)
+doubleclick.net	CDN range (Google)
+googlesyndication.com	CDN range (Google)
+pagead2.googlesyndication.com	CDN range (Google)
+promoted.soundcloud.com	CNAME to shared CDN
+securepubads.g.doubleclick.net	CDN range (Google)
+ads2.focus-news.net	CDN range (Cloudflare)
+asianmedia.com	CDN range (Cloudflare)
+ac24horas.com	CDN range (Cloudflare)
+admanager.uptodown.com	CNAME to shared CDN
+ads.4x4brasil.com.br	CDN range (Cloudflare)
+ads.ck101.com	CDN range (Cloudflare)
+ads.d3corp.com	CNAME to shared CDN
+ads.easyodds.com	CDN range (CloudFront)
+ads.samartdigitalmedia.com	CDN range (Cloudflare)
+ads.tuniscope.com	CDN range (Cloudflare)
+ads2.jenite.bg	CDN range (Cloudflare)
+ads5.matichon.co.th	CDN range (Cloudflare)
+adserver.diariodosertao.com.br	CDN range (Cloudflare)
+murciaeconomia.folioserver.com	CDN range (Cloudflare)
+reklama.silnet.pl	CDN range (Cloudflare)
+www.4x4brasil.com.br	CDN range (Cloudflare)
+www.actuabd.com	CDN range (Cloudflare)
+www.drumcorpsplanet.com	CDN range (Cloudflare)
+hoshiwa.com	CDN range (Cloudflare)
+adtago.s3.amazonaws.com	protected suffix
+analyticsengine.s3.amazonaws.com	protected suffix
+analytics.s3.amazonaws.com	protected suffix
+advice-ads.s3.amazonaws.com	protected suffix
+adservice.google.com	protected suffix
+pagead2.googleadservices.com	CDN range (Google)
+afs.googlesyndication.com	CDN range (Google)
+stats.g.doubleclick.net	CDN range (Google)
+ad.doubleclick.net	CDN range (Google)
+static.doubleclick.net	CDN range (Google)
+m.doubleclick.net	CDN range (Google)
+mediavisor.doubleclick.net	CDN range (Google)
+static.media.net	CNAME to shared CDN
+analytics.google.com	protected suffix
+click.googleanalytics.com	CDN range (Google)
+google-analytics.com	CDN range (Google)
+ssl.google-analytics.com	CDN range (Google)
+adm.hotjar.com	CDN range (CloudFront)
+insights.hotjar.com	CDN range (CloudFront)
+script.hotjar.com	CDN range (CloudFront)
+surveys.hotjar.com	CDN range (CloudFront)
+careers.hotjar.com	CDN range (CloudFront)
+cdn.mouseflow.com	CNAME to shared CDN
+cdn-test.mouseflow.com	CNAME to shared CDN
+freshmarketer.com	CDN range (CloudFront)
+fwtracks.freshmarketer.com	CDN range (CloudFront)
+api.luckyorange.com	CDN range (Cloudflare)
+cdn.luckyorange.com	CDN range (Cloudflare)
+w1.luckyorange.com	CDN range (Cloudflare)
+upload.luckyorange.net	CDN range (Cloudflare)
+cs.luckyorange.net	CDN range (Cloudflare)
+settings.luckyorange.net	CDN range (Cloudflare)
+browser.sentry-cdn.com	CDN range (Fastly)
+pixel.facebook.com	protected suffix
+an.facebook.com	protected suffix
+static.ads-twitter.com	CNAME to shared CDN
+ads-api.twitter.com	CDN range (Cloudflare)
+ads.linkedin.com	CNAME to shared CDN
+analytics.pointdrive.linkedin.com	CNAME to shared CDN
+ads.pinterest.com	CNAME to shared CDN
+log.pinterest.com	CNAME to shared CDN
+trk.pinterest.com	CNAME to shared CDN
+events.reddit.com	CNAME to shared CDN
+ads.youtube.com	protected suffix
+ads-api.tiktok.com	CNAME to shared CDN
+analytics.tiktok.com	CNAME to shared CDN
+ads-sg.tiktok.com	CNAME to shared CDN
+analytics-sg.tiktok.com	CNAME to shared CDN
+business-api.tiktok.com	CNAME to shared CDN
+ads.tiktok.com	CNAME to shared CDN
+log.byteoversea.com	CNAME to shared CDN
+webview.unityads.unity3d.com	CNAME to shared CDN
+iot-eu-logser.realme.com	CNAME to shared CDN
+api.ad.xiaomi.com	CNAME to shared CDN
+iadsdk.apple.com	protected suffix
+metrics.icloud.com	protected suffix
+metrics.mzstatic.com	protected suffix
+api-adservices.apple.com	protected suffix
+books-analytics-events.apple.com	protected suffix
+weather-analytics-events.apple.com	protected suffix
+notes-analytics-events.apple.com	protected suffix
