@@ -9,7 +9,6 @@ hbopenbid.pubmatic.com
 ezoic.net
 g.ezoic.net
 acceptable.a-ads.com
-player.adtelligent.com
 hb.adtelligent.com
 au.np.adproxy.ndmdhs.com
 au-integration.citrusad.com
@@ -53,13 +52,9 @@ serve.adtrackers.net
 # Instart Logic
 instartlogic.com
 www.instartlogic.com
-opencache.com
-sdad.guru
 volantix.com
 www.volantix.com
-insnw.net
 www.insnw.ne
-inscname.net
 
 # SBS On Demand T&T
 thefilter.com
@@ -106,7 +101,6 @@ track.mmsvc.io
 api.south.kontagent.net
 kvinit-prod.api.kochava.com
 rs.fullstory.com
-www.fullstory.com
 adc-ad-assets.adtilt.com
 file-cdn.beeketing.com
 app.adjust.com
@@ -313,7 +307,6 @@ ads30.adcolony.com
 adc3-launch.adcolony.com
 events3alt.adcolony.com
 wd.adcolony.com
-media.net
 identify.hotjar.com
 o2.mouseflow.com
 gtm.mouseflow.com
@@ -350,9 +343,6 @@ adserver.unityads.unity3d.com
 iot-logser.realme.com
 bdapi-ads.realmemobile.com
 bdapi-in-ads.realmemobile.com
-data.mistat.xiaomi.com
-data.mistat.india.xiaomi.com
-data.mistat.rus.xiaomi.com
 sdkconfig.ad.xiaomi.com
 sdkconfig.ad.intl.xiaomi.com
 tracking.rus.miui.com
