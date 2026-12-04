@@ -17,7 +17,8 @@ every site on that IP. A name is kept only if ALL of these hold:
      Google front ends, Apple 17.0.0.0/8.
   4. No CNAME in its chain under a shared CDN or hosting name (Akamai, Fastly, Azure
      Front Door, Edgecast, apple-dns ...). Akamai publishes no ranges: this is how it's caught.
-  5. No address shared with a protected service's own name (resolved at run time).
+  5. No address shared with any allowed name: whitelist, allow/hosts.txt, allow/proposed,
+     PROTECTED_HOSTS (resolved at run time).
 """
 import hashlib, ipaddress, json, os, random, re, sys, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
@@ -123,7 +124,7 @@ googlehosted.com ghs.googlehosted.com google.com googleusercontent.com
 cloudflare.net cdn.cloudflare.net
 edgecastcdn.net systemcdn.net llnwd.net llnw.net footprint.net cdngc.net cdn77.org b-cdn.net kxcdn.com
 stackpathdns.com stackpathcdn.com incapdns.net impervadns.net
-wpengine.com myshopify.com shops.myshopify.com squarespace.com wixdns.net
+wpengine.com wpenginepowered.com omtrdc.net 2o7.net myshopify.com shops.myshopify.com squarespace.com wixdns.net
 github.io github.com netlify.app netlify.com vercel-dns.com vercel.app pages.dev
 '''.split())
 
@@ -240,9 +241,13 @@ PROTECTED |= WHITELIST
 
 PARENTS = {'.'.join(x.split('.')[i:]) for x in PROTECTED | PROTECTED_LITERAL for i in range(1, len(x.split('.')) - 1)}
 ranges = cdn_ranges()
-pres = resolve_all(PROTECTED_HOSTS)
+# Every allowed name's IPs are protected too (2026-12-04: Adobe 66.117.20.x = om.cbsi.com,
+# WP Engine 141.193.213.x = oztam.com.au, GitHub Pages custom domains, Netlify = letsencrypt.org).
+ALLOWED = PROTECTED_LITERAL | set(file_names(os.path.join(lists_repo, 'allow/proposed/hosts-01-infra-media.txt')))
+ALLOWED |= {'www.' + h for h in ALLOWED if h.count('.') == 1}
+pres = resolve_all(sorted(ALLOWED))
 protected_ips = {i for r in pres.values() if r for i in r[0]}
-print('protected IPs:', len(protected_ips), 'unresolved:', [h for h, r in pres.items() if not r or not r[0]])
+print('protected IPs:', len(protected_ips), 'from', len(ALLOWED), 'allowed names')
 
 live_block = set(file_names(os.path.join(lists_repo, 'block/host.txt')))
 taken = set(live_block)

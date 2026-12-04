@@ -38,7 +38,6 @@ euw.adserver.snapads.com
 content.synapsys.us
 
 # Vungle
-www.vungle.com
 
 
 # In-browser Cryptocurrency (Bitcoin-like) miners
@@ -75,7 +74,6 @@ www.roosterfirework.com
 roosterfirework.com
 
 ## Tracking & Telemetry ##
-cws.conviva.com
 invisioncloudstats.com
 www.usekahuna.com
 gate.hockeyapp.net
@@ -317,7 +315,6 @@ events3alt.adcolony.com
 wd.adcolony.com
 media.net
 identify.hotjar.com
-mouseflow.com
 o2.mouseflow.com
 gtm.mouseflow.com
 api.mouseflow.com
@@ -371,7 +368,4 @@ logservice1.hicloud.com
 logbak.hicloud.com
 click.oneplus.cn
 samsungads.com
-smetrics.samsung.com
-nmetrics.samsung.com
-samsung-com.112.2o7.net
 analytics-api.samsunghealthcn.com

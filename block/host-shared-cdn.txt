@@ -172,3 +172,11 @@ stats.g.doubleclick.net
 
 # CDN range (Fastly): 1
 browser.sentry-cdn.com
+
+# IP shared with an allowed name: 6 (Adobe Analytics 66.117.20.x = om.cbsi.com; WP Engine 141.193.213.x = oztam.com.au)
+cws.conviva.com
+mouseflow.com
+nmetrics.samsung.com
+samsung-com.112.2o7.net
+smetrics.samsung.com
+www.vungle.com
