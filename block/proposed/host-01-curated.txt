@@ -8,8 +8,6 @@
 5-c3.bigdata.ctc.neo.xiaomi.com
 7345023508.fxm9485766783.com
 7345023508.fxmconnect.com
-a-ring-fallback.msedge.net
-a-ring.msedge.net
 a.hl.mi.com
 a.union.mi.com
 a.union.xiaomi.com
@@ -288,8 +286,6 @@ az-ad-lgsmartad-com.aws-prd.net
 az-info-lgsmartad-com.aws-prd.net
 az-rdx2-lgtvsdp-com.aws-prd.net
 az.nextlgsdp.com
-b-ring-fallback.msedge.net
-b-ring.msedge.net
 b2banalytics.samsungknox.com
 ba-ad-lgsmartad-com.aws-prd.net
 ba-info-lgsmartad-com.aws-prd.net
@@ -382,9 +378,6 @@ bz-ad-lgsmartad-com.aws-prd.net
 bz-info-lgsmartad-com.aws-prd.net
 bz-rdx2-lgtvsdp-com.aws-prd.net
 bz.nextlgsdp.com
-c-bingapis-com.dual-a-0034.a-msedge.net
-c-ring-fallback.msedge.net
-c-ring.msedge.net
 c01-info-lgsmartad-com.aws-prd.net
 c3-bgp.pandora.xiaomi.com
 c3mini.pandora.xiaomi.com
@@ -636,7 +629,6 @@ dragate-sg.dc.oppomobile.com
 dragate.dc.oppomobile.com
 drm.market.xiaomi.com
 dsp-ad-cache-tm.trafficmanager.net
-dual-s-ring.msedge.net
 dz-ad-lgsmartad-com.aws-prd.net
 dz-info-lgsmartad-com.aws-prd.net
 dz-rdx2-lgtvsdp-com.aws-prd.net
@@ -1043,8 +1035,6 @@ jscatch-in-frontend.heytapmobile.com
 jupiter.intl.sys.miui.com
 jupiter.rus.sys.miui.com
 jupiter.sys.miui.com
-k-ring-fallback.msedge.net
-k-ring.msedge.net
 ke-ad-lgsmartad-com.aws-prd.net
 ke-info-lgsmartad-com.aws-prd.net
 ke-rdx2-lgtvsdp-com.aws-prd.net
@@ -1170,8 +1160,6 @@ rus-service-sg.allawnos.com
 rw-ad-lgsmartad-com.aws-prd.net
 rw-rdx2-lgtvsdp-com.aws-prd.net
 rw.nextlgsdp.com
-s-ring-fallback.msedge.net
-s-ring.msedge.net
 sa-ad-lgsmartad-com.aws-prd.net
 sa-info-lgsmartad-com.aws-prd.net
 sa-rdx2-lgtvsdp-com.aws-prd.net
@@ -1297,8 +1285,6 @@ sys.tv.india.xiaomi.com
 sz-ad-lgsmartad-com.aws-prd.net
 sz-info-lgsmartad-com.aws-prd.net
 sz.nextlgsdp.com
-t-ring-fallback.msedge.net
-t-ring-fallbacks1.msedge.net
 tbm.snssdk.com
 tc.nextlgsdp.com
 td-rdx2-lgtvsdp-com.aws-prd.net
