@@ -359,3 +359,50 @@ logbak.hicloud.com
 click.oneplus.cn
 samsungads.com
 analytics-api.samsunghealthcn.com
+
+# LG webOS TV ads and telemetry (2026-12-05): Gamers Nexus video (via hagezi/dns-blocklists#11412) and the
+# Level1Techs "LG TV Block Mini-How-to", plus the au. variants Australian TVs use. All checked: LG-owned AWS IPs,
+# none shared with a CDN or a protected service. Not here on purpose: OTA (snu/su/nsu/ngfts.lge.com, tv.wiselg.com),
+# ThinQ (lgthinq.com, lgtviot.com), Content Store, voice and billing (lgtvsdp.com, lgappstv.com, lgsmartweb.com,
+# nextlgsdp.com, ibs.nextlgsdp.com): blocking those breaks updates, appliances or apps.
+lgtvcommon.com
+aic.api.adts.lgtvcommon.com
+eic.api.adts.lgtvcommon.com
+aic.cdpbeacon.lgtvcommon.com
+eic.cdpbeacon.lgtvcommon.com
+cdpbeacon.lgtvcommon.com
+aic.cdpsvc.lgtvcommon.com
+eic.cdpsvc.lgtvcommon.com
+cdpsvc.lgtvcommon.com
+aic.cdplauncher.lgtvcommon.com
+aic.rdl.lgtvcommon.com
+eic.rdl.lgtvcommon.com
+rdl.lgtvcommon.com
+netflixvoice.lgtvcommon.com
+nudge.lgtvcommon.com
+homeprv.lgtvcommon.com
+wiseconfig.lgtvcommon.com
+pnv.lgtvcommon.com
+recommend.lgtvcommon.com
+cpauth.lgtvcommon.com
+wiseresource.lgtvcommon.com
+qcardservice.lgtvcommon.com
+qt2-kic.lab.lgtvcommon.com
+lgsmartad.com
+ad.lgsmartad.com
+info.lgsmartad.com
+us.ad.lgsmartad.com
+us.info.lgsmartad.com
+au.ad.lgsmartad.com
+au.info.lgsmartad.com
+us.emp.lgsmartplatform.com
+au.emp.lgsmartplatform.com
+us.lgeapi.com
+au.lgeapi.com
+rdx2.nextlgsdp.com
+us.rdx2.nextlgsdp.com
+au.rdx2.nextlgsdp.com
+ibsstat.nextlgsdp.com
+au.ibsstat.nextlgsdp.com
+lggalleryplus.com
+na-ssp-pix.adstk.io

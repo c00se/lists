@@ -192,3 +192,7 @@ player.adtelligent.com
 data.mistat.xiaomi.com
 data.mistat.india.xiaomi.com
 data.mistat.rus.xiaomi.com
+
+# LG TV findings on shared IPs (2026-12-05): DNS-level only
+cdn-media.brightline.tv
+ueiwsp.com
