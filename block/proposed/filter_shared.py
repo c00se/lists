@@ -9,7 +9,8 @@ names whose IPs are shared, so blocking them would hit other sites:
      (shared hosting, parking, ad servers on shared fronts)
   3. an IP's reverse name is a CDN or shared host (Akamai, Fastly, Microsoft edge ...);
      Google Cloud VMs (googleusercontent) are single tenant and stay
-  4. the name is a shared anycast front (msedge.net: Microsoft edge rings)
+  4. the name is under a shared platform (SHARED_SUFFIXES: Microsoft edge, Azure, cloud storage, page hosts,
+     tunnels), or a made-up sibling name or the parent site resolves to the same IP (wildcard or shared front),
      or an IP is in WP Engine's shared range or Cloudflare DNS (1.1.1.0/24, 1.0.0.0/24)
   5. an IP, or its /24, is the live IP of a service in use (PROTECTED_NAMES)
 
@@ -41,8 +42,15 @@ www.bing.com outlook.office.com outlook.office365.com login.microsoftonline.com 
 graph.microsoft.com update.microsoft.com dl.delivery.mp.microsoft.com onedrive.live.com www.office.com mcr.microsoft.com
 management.azure.com vscode.download.prss.microsoft.com marketplace.visualstudio.com edge.microsoft.com config.edge.skype.com'''.split()
 FIXED_IPS = ['162.159.192.1', '162.159.192.2', '162.159.193.0', '1.1.1.1', '1.0.0.1', '8.8.8.8', '8.8.4.4', '9.9.9.9']
-# Names under these suffixes are anycast fronts shared by many services (Microsoft edge rings: Teams, Office, Bing)
-SHARED_SUFFIXES = ['msedge.net']
+# Names under these suffixes sit on fronts shared by many tenants or services: blocking one name's IP blocks
+# the whole platform (Microsoft edge rings, Azure, AWS and Google storage, app and page hosts, tunnels)
+SHARED_SUFFIXES = '''msedge.net windows.net trafficmanager.net azurewebsites.net cloudapp.net cloudapp.azure.com azureedge.net
+azurefd.net amazonaws.com cloudfront.net googleapis.com appspot.com googleusercontent.com web.app firebaseapp.com
+google.com blogspot.com github.io pages.dev workers.dev r2.dev vercel.app netlify.app herokuapp.com onrender.com fly.dev
+surge.sh glitch.me repl.co replit.app lovable.app tumblr.com wordpress.com wixsite.com weebly.com 000webhostapp.com
+myshopify.com webflow.io framer.app framer.website notion.site carrd.co square.site edgeone.dev edgeone.app
+ngrok.io ngrok.app ngrok-free.app trycloudflare.com loca.lt arweave.net ipfs.io dweb.link aliyuncs.com myqcloud.com
+webwave.dev inbrowser.link b-cdn.net translate.goog'''.split()
 SHARED_NETS = [ipaddress.ip_network(n) for n in ['141.193.213.0/24', '1.1.1.0/24', '1.0.0.0/24']]
 CDN_PTR = ['akamai', 'wpengine', 'fastly', 'cloudfront', 'edgecast', 'edgekey', 'cloudflare', 'azure', 'msedge',
            'incapsula', 'imperva', 'stackpath', 'cdn77', 'bunny', 'shopify', 'squarespace', 'wix', 'netlify', 'vercel',
@@ -84,6 +92,11 @@ def main():
     for n, ips in res.items():
         for ip in ips or []:
             ip_regs[ip].add(reg(n))
+    # Wildcard or parent-shared fronts: a made-up sibling name, or the parent site, on the same IP
+    subs = [n for n in names if n != reg(n) and res.get(n)]
+    probes = {n: ('zq7x3k9-probe.' + n.split('.', 1)[1], reg(n)) for n in subs}
+    with cf.ThreadPoolExecutor(64) as ex:
+        pres = dict(ex.map(lambda q: doh(q, 'A'), sorted({q for v in probes.values() for q in v})))
     uniq = sorted({ip for v in res.values() for ip in v or []})
     with cf.ThreadPoolExecutor(64) as ex:
         ptr = dict(ex.map(lambda ip: (ip, doh('.'.join(reversed(ip.split('.'))) + '.in-addr.arpa', 'PTR')[1]), uniq))
@@ -94,6 +107,10 @@ def main():
         ips = res.get(n)
         if not ips:
             return 'no-ipv4'
+        for q, label in zip(probes.get(n, ()), ('wildcard-front', 'parent-shared')):
+            same = set(ips) & set(pres.get(q) or [])
+            if same:
+                return f'{label} {sorted(same)[0]} ({q})'
         for ip in ips:
             a = ipaddress.ip_address(ip)
             if ip in pip or ipaddress.ip_network(ip + '/24', strict=False) in p24:
@@ -121,6 +138,12 @@ def main():
         head = [h for h in head if not h.startswith('# Shared-IP pass')] + [note]
         (HERE / f).write_text('\n'.join(head + keep) + '\n')
         print(f, len(body), '->', len(keep))
+    kept = {n for _, (_, b) in data.items() for n in b} - {d.split()[0] for d in dropped}
+    old = HERE / 'shared-ip-dropped.txt'
+    if old.exists():  # keep earlier drops (a rerun reads lists already filtered)
+        seen = {d.split()[0] for d in dropped}
+        dropped += [l for l in old.read_text().splitlines()
+                    if l and not l.startswith('#') and l.split()[0] not in seen and l.split()[0] not in kept]
     (HERE / 'shared-ip-dropped.txt').write_text(
         '# Names dropped from host-0*.txt by filter_shared.py (2026-12-05): blocking their IPs would hit other sites.\n'
         '# Block these at DNS level only, never in a firewall Domain list.\n' + '\n'.join(sorted(dropped)) + '\n')
