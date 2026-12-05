@@ -14,6 +14,8 @@ Extra UniFi lists to try **on top of** the live files. The live files are `block
 
 ## 1
 
+**Status, 2026-12-05.** A second pass, `filter_shared.py`, dropped every name on a shared or CDN IP, on Cloudflare DNS (`1.1.1.1`), or on a service's IP or /24. The first build still had 9 threat names on `1.1.1.1` and 6 ad names on Quay's Akamai IPs. Kept: `host-01` 1,552, `host-02` 3,538, `host-03` 3,723; the 10,187 dropped names, each with its reason, are in `shared-ip-dropped.txt` (DNS-level blocking only). In UniFi: `ip-01` as `IP-BLOCKLIST-2` (E-03d); `ip-02` not attached, since every entry is already in `c00se/blocklist` `all-ips.txt` (E-03a); the three host files as `DOM-BLOCK-01` to `-03` (Task 6 record 2026-12-05).
+
 **Status, 2026-12-04 (handover).**
 
 | File | Entries | Kept of | Main drops |
@@ -87,6 +89,12 @@ python3 -I block/proposed/make.py . ../blocklist ../whitelist <scratch folder>
 ```
 
 It writes the five files and `stats.json` (the count dropped by each check) into `block/proposed/`.
+
+Then always run the shared-IP pass (about 5 min), or the host files go back to holding shared IPs:
+
+```bash
+python3 -I block/proposed/filter_shared.py
+```
 
 &nbsp;
 
