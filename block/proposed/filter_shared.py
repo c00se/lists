@@ -9,7 +9,8 @@ names whose IPs are shared, so blocking them would hit other sites:
      (shared hosting, parking, ad servers on shared fronts)
   3. an IP's reverse name is a CDN or shared host (Akamai, Fastly, Microsoft edge ...);
      Google Cloud VMs (googleusercontent) are single tenant and stay
-  4. an IP is in WP Engine's shared range or Cloudflare DNS (1.1.1.0/24, 1.0.0.0/24)
+  4. the name is a shared anycast front (msedge.net: Microsoft edge rings)
+     or an IP is in WP Engine's shared range or Cloudflare DNS (1.1.1.0/24, 1.0.0.0/24)
   5. an IP, or its /24, is the live IP of a service in use (PROTECTED_NAMES)
 
 Rewrites host-0*.txt in place and writes shared-ip-dropped.txt with the reason
@@ -35,8 +36,13 @@ plex.tv clients.plex.tv app.plex.tv pubsub.plex.tv
 controlplane.tailscale.com login.tailscale.com log.tailscale.io derp10.tailscale.com derp21.tailscale.com
 api.anthropic.com claude.ai deb.debian.org security.debian.org archive.ubuntu.com download.proxmox.com
 acme-v02.api.letsencrypt.org api.crowdsec.net pypi.org files.pythonhosted.org registry.npmjs.org
-www.google.com www.youtube.com www.apple.com icloud.com api.protonvpn.ch account.proton.me netflix.com www.netflix.com'''.split()
+www.google.com www.youtube.com www.apple.com icloud.com api.protonvpn.ch account.proton.me netflix.com www.netflix.com
+www.bing.com outlook.office.com outlook.office365.com login.microsoftonline.com login.live.com www.microsoft.com teams.microsoft.com
+graph.microsoft.com update.microsoft.com dl.delivery.mp.microsoft.com onedrive.live.com www.office.com mcr.microsoft.com
+management.azure.com vscode.download.prss.microsoft.com marketplace.visualstudio.com edge.microsoft.com config.edge.skype.com'''.split()
 FIXED_IPS = ['162.159.192.1', '162.159.192.2', '162.159.193.0', '1.1.1.1', '1.0.0.1', '8.8.8.8', '8.8.4.4', '9.9.9.9']
+# Names under these suffixes are anycast fronts shared by many services (Microsoft edge rings: Teams, Office, Bing)
+SHARED_SUFFIXES = ['msedge.net']
 SHARED_NETS = [ipaddress.ip_network(n) for n in ['141.193.213.0/24', '1.1.1.0/24', '1.0.0.0/24']]
 CDN_PTR = ['akamai', 'wpengine', 'fastly', 'cloudfront', 'edgecast', 'edgekey', 'cloudflare', 'azure', 'msedge',
            'incapsula', 'imperva', 'stackpath', 'cdn77', 'bunny', 'shopify', 'squarespace', 'wix', 'netlify', 'vercel',
@@ -83,6 +89,8 @@ def main():
         ptr = dict(ex.map(lambda ip: (ip, doh('.'.join(reversed(ip.split('.'))) + '.in-addr.arpa', 'PTR')[1]), uniq))
 
     def why(n):
+        if any(n == x or n.endswith('.' + x) or n.endswith('-' + x) for x in SHARED_SUFFIXES):
+            return 'shared-edge-name'
         ips = res.get(n)
         if not ips:
             return 'no-ipv4'

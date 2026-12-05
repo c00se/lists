@@ -946,12 +946,10 @@ rayjump.com
 rcm.shinobi.jp
 rdtk.io
 recs.shareaholic.com
-referralware.com
 reklam.rfsl.se
 reklama.mironet.cz
 reklamcsere.hu
 relestar.com
-reporo.net
 republika.onet.pl
 reson8.com
 retagro.com
@@ -1342,8 +1340,6 @@ adsurve.com
 adt.com.vn
 adtaily.pl
 adtheorent.com
-adtima-media.zadn.vn
-adtima-media.zascdn.me
 adtima-static.zascdn.me
 adtima-video.zascdn.me
 adtrack.voicestar.com
@@ -1409,9 +1405,7 @@ aj1070.online
 aj1432.online
 aj1559.online
 aj1716.online
-aj1985.online
 aj2031.online
-aj2532.bid
 aj2550.bid
 aj2551.bid
 aj2635.bid
@@ -1563,7 +1557,6 @@ assets.kochava.com
 astat.bugly.qq.com
 astjigglypuffchan.com
 aswpapius.com
-atala-apw.com
 atanx.alicdn.com
 atomex.net
 ats.otto.de
@@ -1615,7 +1608,6 @@ bazamodov.ru
 bd51static.com
 beachfront.com
 beacon-api.aliyuncs.com
-beacon.adelphic.com
 beacon.dropbox.com
 beacon.joinlede.com
 beacon.peakhour.io
@@ -2010,7 +2002,6 @@ error-analytics-production.shopifysvc.com
 error-analytics-sessions-production.shopifysvc.com
 error-collector.ted.com
 errors.house
-erysilenitmanb.com
 etl.xlmc.sandai.net
 etology.com
 etx.indiatimes.com
@@ -2432,7 +2423,6 @@ logs.game.qq.com
 logs.openbank.com
 logtake.weidian.com
 lonrtp1.marketo.com
-losingoldfry.com
 lotteryaffiliates.com
 loverevenue.com
 lp.apac.business.samsung.com
@@ -2454,7 +2444,6 @@ m-pathy.com
 m.1gr.cz
 m.exactag.com
 m.skimresources.com
-m.zedcdn.me
 m2track.co
 macan-native.com
 machineryvegetable.com
@@ -2552,7 +2541,6 @@ mvconf.cloud.360safe.com
 myads.company
 myads.telkomsel.com
 mylot.com
-mythdev.b-cdn.net
 myusersonline.com
 n0v1cdn.com
 native-ads-events-api2.c4s-rd.services
@@ -3352,7 +3340,6 @@ uncn.jp
 underdog.media
 unityads.unity3d.com
 unlocky.xyz
-unnajd.com
 updates.gaylordhotels.com
 upl.net-solutions.vn
 upskittyan.com
