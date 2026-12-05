@@ -1,10 +1,10 @@
 # Proposed step 1: your curated blocklist names (c00se/blocklist list-hostnames*.txt), filtered safe.
 # Built 2026-12-04 by block/proposed/make.py. At most 9,000 entries. See block/proposed/README.md.
+# Shared-IP pass 2026-12-05 (filter_shared.py): dropped names are in shared-ip-dropped.txt.
 0001-metrics1-data-hicloud-com.geac.dbankedge.cn
 0001-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn
 0002-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn
 11-c3.bigdata.ctc.neo.xiaomi.com
-3rdupgrade.pandora.xiaomi.com
 5-c3.bigdata.ctc.neo.xiaomi.com
 7345023508.fxm9485766783.com
 7345023508.fxmconnect.com
@@ -43,8 +43,6 @@ aax-vx-fe-us-west-2.amazon-adsystem.com
 aax-vx-us-us-east-1.amazon-adsystem.com
 aax-vx-us-us-west-2.amazon-adsystem.com
 abroad.api.comm.intl.miui.com
-abtest-ch.snssdk.com
-ac2.msn.com
 acr-au-prd.samsungcloud.tv
 acr-br-prd.samsungcloud.tv
 acr-ca-prd.samsungcloud.tv
@@ -58,15 +56,12 @@ activity.hybrid.xiaomi.com
 ad-drcn.media.dbankcloud.cn
 ad-growth-in.heytapmobile.com
 ad-growth-ru.heytapmobile.com
-ad.mi.com
-ad.msn.com
 ad.nettvservices.com
 ad.nextlgsdp.com
 ad.quickapp.hybrid.xiaomi.com
 ad.tiktok.tv
 ad8641f3cff742de893d919add74c2bb.ssm1.internet.sony.tv
 ad8641f3cff742de893d919add74c2bb.ssm2.internet.sony.tv
-adevents.msn.com
 adlog.vivo.com
 adlog.vivo.com.cn
 adm-smc-cn.heytapmobi.com
@@ -79,16 +74,11 @@ ads-drru.cloud.huawei.ru
 ads-drru.platform.hihonorcloud.com
 ads-marketing-vivofs.vivo.com.cn
 ads-marketing-vivofs.vivo.com.cn.ctdns.cn
-ads.bing.com
 ads.cloud.huawei.com
-ads.eu.msn.com
-ads.jp.msn.com
-ads.msn.com
 ads.snapchat.com
 ads.tiktok.tv
 ads.tumblr.com
 adsdk.vivo.com.cn
-adserver.bing.com
 adsfs-sdkconfig.heytapimage.com
 adstore.response.gcp.eastus.trafficmanager.net
 adv.ettoday.net
@@ -119,9 +109,7 @@ adx-u-in.heytapmobile.com
 adx-u-ru.heytapmobile.com
 adx-u-sg.heytapmobile.com
 adx-union-sg.heytapmobile.com
-adx.tv.mi.com
 adxh3-op-sg.heytapmobile.com
-adxlog-adnet.vivo.com.cn
 adxu-bigo-sg.heytapmobile.com
 ae-ad-lgsmartad-com.aws-prd.net
 ae-info-lgsmartad-com.aws-prd.net
@@ -158,7 +146,6 @@ analytics-dev-simpad-events.servicebus.windows.net
 analytics-stg.samsungknox.com
 analytics.bigdata.samsung.com
 analytics.mpay.samsung.com
-analytics.msnbc.msn.com
 analytics.roku.com
 analytics.samsungedo.com
 analytics.samsungknox.com
@@ -221,21 +208,13 @@ app.migc.xiaomi.com
 app.miui.com
 app.xiaomi.com
 appconf.heytapdownload.com
-applog.snssdk.com
 appstore-trace-h5sdk.vivo.com.cn
-appstore.cdn.pandora.xiaomi.com
-appstore.pandora.xiaomi.com
-appstore.ptmi.gitv.tv
 apu.samsungelectronics.com
 aq.nextlgsdp.com
 ar-ad-lgsmartad-com.aws-prd.net
 ar-info-lgsmartad-com.aws-prd.net
 ar-rdx2-lgtvsdp-com.aws-prd.net
 ar.nextlgsdp.com
-arc1.msn.com
-arc2.msn.com
-arc3.msn.com
-arc9.msn.com
 as.nextlgsdp.com
 asia-abeacdataonrt-stsdk.vivoglobal.com
 asia-abeacdataort-stsdk.vivoglobal.com
@@ -308,7 +287,6 @@ awsusor0-cdn.fds-ssl.api.xiaomi.com
 az-ad-lgsmartad-com.aws-prd.net
 az-info-lgsmartad-com.aws-prd.net
 az-rdx2-lgtvsdp-com.aws-prd.net
-az.appstore.vivo.com.cn
 az.nextlgsdp.com
 b-ring-fallback.msedge.net
 b-ring.msedge.net
@@ -317,7 +295,6 @@ ba-ad-lgsmartad-com.aws-prd.net
 ba-info-lgsmartad-com.aws-prd.net
 ba-rdx2-lgtvsdp-com.aws-prd.net
 ba.nextlgsdp.com
-bat.bing.com
 bb-ad-lgsmartad-com.aws-prd.net
 bb-info-lgsmartad-com.aws-prd.net
 bb.nextlgsdp.com
@@ -353,7 +330,6 @@ bj-ad-lgsmartad-com.aws-prd.net
 bj-info-lgsmartad-com.aws-prd.net
 bj-rdx2-lgtvsdp-com.aws-prd.net
 bj.nextlgsdp.com
-bldr.mkt.samsung.com
 blog-advertising-qa.us-east-1.dev.msc.roku.com
 blog-advertising-v2-qa.us-east-1.dev.msc.roku.com
 blog-advertising-v2.us-east-1.msc.roku.com
@@ -366,8 +342,6 @@ bn.nextlgsdp.com
 bo-ad-lgsmartad-com.aws-prd.net
 bo-rdx2-lgtvsdp-com.aws-prd.net
 bo.nextlgsdp.com
-bossadmin.pandora.xiaomi.com
-box.pandora.xiaomi.com
 bpu.samsungelectronics.com
 bq.nextlgsdp.com
 br-ad-lgsmartad-com.aws-prd.net
@@ -394,11 +368,7 @@ bs-info-lgsmartad-com.aws-prd.net
 bs-rdx2-lgtvsdp-com.aws-prd.net
 bs.nextlgsdp.com
 bsp-di-in.heytapmobile.com
-bsp.sasdc.pandora.xiaomi.com
-bss.pandora.xiaomi.com
 bt.nextlgsdp.com
-bugreport.xiaomi.net
-business.samsungusa.com
 bv.nextlgsdp.com
 bw-ad-lgsmartad-com.aws-prd.net
 bw-info-lgsmartad-com.aws-prd.net
@@ -415,8 +385,6 @@ bz.nextlgsdp.com
 c-bingapis-com.dual-a-0034.a-msedge.net
 c-ring-fallback.msedge.net
 c-ring.msedge.net
-c.bing.com
-c.bingapis.com
 c01-info-lgsmartad-com.aws-prd.net
 c3-bgp.pandora.xiaomi.com
 c3mini.pandora.xiaomi.com
@@ -449,7 +417,6 @@ ch-rdx2-lgtvsdp-com.aws-prd.net
 ch.nextlgsdp.com
 ch.tv.global.mi.com
 child.sec.miui.com
-chong.sec.miui.com
 ci-ad-lgsmartad-com.aws-prd.net
 ci-info-lgsmartad-com.aws-prd.net
 ci-rdx2-lgtvsdp-com.aws-prd.net
@@ -530,7 +497,6 @@ cm-ad-lgsmartad-com.aws-prd.net
 cm-info-lgsmartad-com.aws-prd.net
 cm-rdx2-lgtvsdp-com.aws-prd.net
 cm.nextlgsdp.com
-cms.sec.miui.com
 cn-ad-lgsmartad-com.aws-prd.net
 cn-api.mcsvc.samsung.com.cn
 cn-info-lgsmartad-com.aws-prd.net
@@ -569,7 +535,6 @@ co.nextlgsdp.com
 collection-location-livenet.trafficmanager.net
 collector.azure.cn
 comc4l7.pandora.xiaomi.com
-commerce.bing.com
 conf-in-dc.heytapmobile.com
 conn-service-cn-03.allawntech.com
 conn-service-cn-04.allawntech.com
@@ -634,7 +599,6 @@ de-info-lgsmartad-com.aws-prd.net
 de-rdx2-lgtvsdp-com.aws-prd.net
 de.ioam.de
 de.nextlgsdp.com
-de.pandora.xiaomi.com
 de.tv.global.mi.com
 dev-apigw.samsungdmroute.com
 device-ups.push.heytapmobi.com
@@ -672,7 +636,6 @@ dragate-sg.dc.oppomobile.com
 dragate.dc.oppomobile.com
 drm.market.xiaomi.com
 dsp-ad-cache-tm.trafficmanager.net
-dsplog-adnet.vivo.com.cn
 dual-s-ring.msedge.net
 dz-ad-lgsmartad-com.aws-prd.net
 dz-info-lgsmartad-com.aws-prd.net
@@ -778,9 +741,7 @@ fkp.samsungcloudsolution.com
 fkp.samsungcloudsolution.net
 flash.sec.intl.miui.com
 flash.sec.miui.com
-flex.msn.com
 flingo.tv
-flow.sec.miui.com
 fls-cn.amazon-adsystem.com
 fls-cn.amazon.cn
 fm.nextlgsdp.com
@@ -801,8 +762,6 @@ fxltsbl.com
 g-api-eu.ekatox.com
 g-api-in.ekatox.com
 g-api-ru.ekatox.com
-g.bing.com
-g00.msn.com
 ga-ad-lgsmartad-com.aws-prd.net
 ga-info-lgsmartad-com.aws-prd.net
 ga.nextlgsdp.com
@@ -862,17 +821,8 @@ grs-dbankcloud-com-dra.appacc.dbankedge.cn
 grs-dbankcloud-com-dra.edge.dbankedge.cn
 grs-dbankcloud-com-dra.region.dbankedge.cn
 grs-dbankcloud-com-drcn.wec.dbankedge.cn
-grs-dbankcloud-com-dre.appacc-region.dbankedge.cn
-grs-dbankcloud-com-dre.appacc.dbankedge.cn
-grs-dbankcloud-com-dre.edge.dbankedge.cn
-grs-dbankcloud-com-dre.region.dbankedge.cn
-grs.dbankcloud.asia
-grs.dbankcloud.cn
-grs.dbankcloud.com
-grs.dbankcloud.eu
 grs.hihonorcloud.com
 gs.nextlgsdp.com
-gstat.pandora.xiaomi.com
 gt-ad-lgsmartad-com.aws-prd.net
 gt-info-lgsmartad-com.aws-prd.net
 gt-rdx2-lgtvsdp-com.aws-prd.net
@@ -888,8 +838,6 @@ gy-rdx2-lgtvsdp-com.aws-prd.net
 gy.nextlgsdp.com
 h1.msn.com
 h2.msn.com
-h5.tv.mi.com
-h6.msn.com
 haohuo.snssdk.com
 hbbtv-extern-fe01.sim-technik.de
 hbbtv.qvc.de
@@ -943,14 +891,12 @@ hu-rdx2-lgtvsdp-com.aws-prd.net
 hu.nextlgsdp.com
 hu.tv.global.mi.com
 huosai.xiaomi.com
-hybrid.miui.com
 i-cn01a.ocloud.heytapmobi.com
 i-in.browser.heytapmobile.com
 i-insurance.finzfin.com
 i-sg.browser.heytapmobile.com
 i-sg01a.ocloud.heytapmobi.com
 i-th.browser.heytapmobile.com
-i.snssdk.com
 i.xiaomi.com
 icosa-service-in-01.allawnos.com
 icosa-service-in-02.allawnos.com
@@ -1038,8 +984,6 @@ inference-app-gateway.eastus2.cloudapp.azure.com
 inference-app-gateway.koreacentral.cloudapp.azure.com
 inference-app-gateway.northeurope.cloudapp.azure.com
 inference-location-livenet.trafficmanager.net
-intl.up.w.xk.miui.com
-invoice.netroam.mihome.xiaomi.net
 io.nextlgsdp.com
 iot-earbuds-cn.heytapmobi.com
 ip.ptqy.gitv.tv
@@ -1157,8 +1101,6 @@ lb-ad-lgsmartad-com.aws-prd.net
 lb-info-lgsmartad-com.aws-prd.net
 resolver.mi.xiaomi.com
 resolver.msg.global.xiaomi.net
-rmads.eu.msn.com
-rmads.msn.com
 rms-behavior-collect-drcn.hihonorcdn.com
 rnd-cbgpas01.huawei.com
 ro-ad-lgsmartad-com.aws-prd.net
@@ -1225,7 +1167,6 @@ ru.nextlgsdp.com
 ru.tv.global.mi.com
 rus-service-in.allawnos.com
 rus-service-sg.allawnos.com
-ruvideo.cdn.pandora.intl.xiaomi.com
 rw-ad-lgsmartad-com.aws-prd.net
 rw-rdx2-lgtvsdp-com.aws-prd.net
 rw.nextlgsdp.com
@@ -1241,7 +1182,6 @@ samsung.bimtrackapp.co
 samsung.ecorebates.com
 samsung.telemetry.eyeo.com
 samsungads.adsmeasurement.com
-samsungallstore.com
 samsungelectronics.com
 samsungott.sora.yoyi.com.cn
 samsungr.com
@@ -1277,7 +1217,6 @@ se.nextlgsdp.com
 se.tv.global.mi.com
 sea-log-rcv.vansound.com
 seao.business.samsung.com
-sec-cdn.static.xiaomi.net
 secure-ads.tumblr.com
 secure.report.iss.xiaomi.com
 self-events-data.trafficmanager.net
@@ -1292,7 +1231,6 @@ sh.nextlgsdp.com
 shealth-analytics-api.samsunghealth.com
 shealth-analytics-stg-api.samsunghealth.com
 shoes.app-xae.xiaomi.com
-shop.pandora.xiaomi.com
 si-ad-lgsmartad-com.aws-prd.net
 si-info-lgsmartad-com.aws-prd.net
 si-rdx2-lgtvsdp-com.aws-prd.net
@@ -1325,14 +1263,12 @@ sr-ad-lgsmartad-com.aws-prd.net
 sr-info-lgsmartad-com.aws-prd.net
 sr-rdx2-lgtvsdp-com.aws-prd.net
 sr.nextlgsdp.com
-srtb.msn.com
 srv.greenguard.sec.miui.com
 srv.sec.miui.com
 ss-telemetry.servicebus.windows.net
 ss.nextlgsdp.com
 sso.internetat.tv
 ssp-prod-eastus-nonmutt.trafficmanager.net
-ssp.xiaomi.com
 st-ads-jssdk.vivo.com.cn
 st-sl.vivoglobal.com
 st.nextlgsdp.com
@@ -1347,9 +1283,7 @@ stats.hbbtv.smartclip.net
 stats.samsungpass.com
 statusapi.micloud.xiaomi.net
 sticker-service-in.allawnos.com
-stjjp.msn.com
 storedl1.nearme.com.cn
-stream.snssdk.com
 stsdk.vivoglobal.com
 sv-ad-lgsmartad-com.aws-prd.net
 sv-info-lgsmartad-com.aws-prd.net
@@ -1365,14 +1299,6 @@ sz-info-lgsmartad-com.aws-prd.net
 sz.nextlgsdp.com
 t-ring-fallback.msedge.net
 t-ring-fallbacks1.msedge.net
-t1.market.xiaomi.com
-t15.market.xiaomi.com
-t17.market.xiaomi.com
-t2.market.xiaomi.com
-t3.market.xiaomi.com
-t4.market.xiaomi.com
-t5.market.xiaomi.com
-t7.market.xiaomi.com
 tbm.snssdk.com
 tc.nextlgsdp.com
 td-rdx2-lgtvsdp-com.aws-prd.net
@@ -1381,7 +1307,6 @@ teams-events-data.trafficmanager.net
 telemetry-lcp.trafficmanager.net
 telemetry.eastus.trafficmanager.net
 temai.snssdk.com
-testit.miui.com
 tf.nextlgsdp.com
 tg-ad-lgsmartad-com.aws-prd.net
 tg-info-lgsmartad-com.aws-prd.net
@@ -1410,11 +1335,7 @@ tn-ad-lgsmartad-com.aws-prd.net
 tn-info-lgsmartad-com.aws-prd.net
 tn-rdx2-lgtvsdp-com.aws-prd.net
 tn.nextlgsdp.com
-tnc3-aliec2.snssdk.com
-tnc3-alisc1.snssdk.com
-tnc3-bjlgy.snssdk.com
 to.nextlgsdp.com
-tobapplog.snssdk.com
 toblog.snssdk.com
 tr-ad-lgsmartad-com.aws-prd.net
 tr-album-api.vivoglobal.com
@@ -1455,7 +1376,6 @@ trackerfeed.ddxq.mobi
 tracking-adnet.vivo.com.cn
 tracking-data-drru.platform.hihonorcloud.com
 tracking-data.platform.hihonorcloud.com
-tracking.americas.business.samsung.com
 tracking.apac.business.samsung.com
 tracking.eu.miui.com
 tracking.europe.business.samsung.com
@@ -1463,9 +1383,7 @@ tracking.intl.miui.com
 tracking.miui.com
 tracking.mkt-email.samsungsds.com
 tracking.smartbusiness.samsung.com
-transfer.sec.miui.com
 trvdp.com
-tsearch.snssdk.com
 tt-ad-lgsmartad-com.aws-prd.net
 tt-info-lgsmartad-com.aws-prd.net
 tt-rdx2-lgtvsdp-com.aws-prd.net
@@ -1491,13 +1409,11 @@ ua.tv.global.mi.com
 uba.huaweicloud.com
 ubacollect-drcn.cloud.dbankcloud.cn
 uc-track-ru.oneplus.com
-udc.msn.com
 ug-ad-lgsmartad-com.aws-prd.net
 ug-drcn.media.dbankcloud.cn
 ug-info-lgsmartad-com.aws-prd.net
 ug-rdx2-lgtvsdp-com.aws-prd.net
 ug.nextlgsdp.com
-ug.snssdk.com
 uk-monitor-stsdk.vivoglobal.com
 uk-nrt-stsdk.vivoglobal.com
 uk-prt-stsdk.vivoglobal.com
@@ -1507,7 +1423,6 @@ ums-telemetry-cn.heytapmobi.com
 unagi.amazon.cn
 unified-ter-na.hismarttv.com
 update.avlyun.sec.miui.com
-upgrade.pandora.xiaomi.com
 upu.samsungelectronics.com
 us-ad-lgsmartad-com.aws-prd.net
 us-info-lgsmartad-com.aws-prd.net
@@ -1544,7 +1459,6 @@ vaes-fe-preprod.amazon-adsystem.com
 vaes-fe.amazon-adsystem.com
 vaes-na-preprod.amazon-adsystem.com
 vaes-na.amazon-adsystem.com
-vas-hl-x.snssdk.com
 vc-ad-lgsmartad-com.aws-prd.net
 vc.nextlgsdp.com
 vcl-brain.snssdk.com
@@ -1568,9 +1482,6 @@ vfwm-us-west.amazon-adsystem.com
 vfwm-us.amazon-adsystem.com
 vfwm.amazon-adsystem.com
 vg.nextlgsdp.com
-vhs.wwstat.com
-vhs.wwstat.com.eo.dnse0.com
-vhs.wwstat.com.eo.unicomcdn.com.cn
 vi.nextlgsdp.com
 video-api-gl.heytapmobile.com
 video-api-in.heytapmobile.com
@@ -1587,7 +1498,6 @@ vn.nextlgsdp.com
 vn.tv.global.mi.com
 vu-ad-lgsmartad-com.aws-prd.net
 vu.nextlgsdp.com
-w.pandora.xiaomi.com
 wap.game.xiaomi.com
 watsoncab.trafficmanager.net
 wayfinderanalytics.servicebus.windows.net
@@ -1596,7 +1506,6 @@ weus2watcab01.blob.core.windows.net
 weus2watcab02.blob.core.windows.net
 wf.nextlgsdp.com
 win-global-asimov-leafs-events-data.trafficmanager.net
-win10-trt.msedge.net
 wms-fe.amazon-adsystem.com
 ws.nextlgsdp.com
 wtradv.market.xiaomi.com
@@ -1606,7 +1515,6 @@ xadx.file.market.xiaomi.com
 xiazai.xiaomi.com
 xk.nextlgsdp.com
 xlog-o.byteoversea.com
-xlog.snssdk.com
 xml.opera.com
 xn-ex-adreq-asa-c5b.vivoglobal.com
 xpu.samsungelectronics.com
