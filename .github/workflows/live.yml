@@ -1,11 +1,11 @@
-# live: keeps live/ (the end-state UniFi URLs, ADR 0017) identical to the sources UniFi reads today, so lists can be
-# re-pointed one at a time with no change in content. Replaced by the private build in network/lists-src/ later.
+# live: copies the whitelist and blocklist builds into live/ (the URLs UniFi reads, ADR 0017). Replaced by the private
+# build in workspace network/lists-src/ once it publishes.
 name: live
 
 on:
   push:
     branches: [main]
-    paths: ['block/**', 'allow/**', '.github/sync-live.sh', '.github/workflows/live.yml']
+    paths: ['.github/sync-live.sh', '.github/workflows/live.yml']
   schedule:
     - cron: '43 */6 * * *'   # every 6 h: picks up blocklist's daily build (18:17 UTC) and whitelist edits
   workflow_dispatch:
